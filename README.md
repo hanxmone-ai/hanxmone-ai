@@ -24,7 +24,7 @@ from zero to App Store / Google Play and into real stores and schools.
 | [flutter-ble-kit](https://github.com/hanxmone-ai/flutter-ble-kit) | Flutter Bluetooth LE app and toolkit: scanning, GATT browser, live heart rate, auto-reconnect and receipt printing over BLE, with a demo mode that runs without hardware |
 | [streaming-chat-demo](https://github.com/hanxmone-ai/streaming-chat-demo) ([live demo](https://hanxmone-ai.github.io/streaming-chat-demo/)) | Streaming LLM chat without frameworks: a Node server relays any OpenAI-compatible API as server-sent events, cancels the model call on Stop, and a 15 KB TypeScript client renders Markdown as it arrives |
 | [voice-assistant-demo](https://github.com/hanxmone-ai/voice-assistant-demo) ([live demo](https://hanxmone-ai.github.io/voice-assistant-demo/)) | Hands-free voice assistant in the browser: voice activity detection, answers spoken sentence by sentence while the model streams, and barge-in that stops the model and the audio the moment you talk |
-| llm-router-lite *(coming soon)* | Self-hosted LLM gateway: one OpenAI-style API, routing across providers, retries, fallback and token accounting |
+| [llm-router-lite](https://github.com/hanxmone-ai/llm-router-lite) | Self-hosted LLM gateway: one OpenAI-style API in front of OpenAI, Claude, DeepSeek and Ollama, with routing, retries, fallback and a circuit breaker; per-client keys, model lists and monthly budgets; a token usage dashboard. Python, Docker, 43 tests |
 
 #### Selected work (closed source, described only)
 
@@ -35,6 +35,6 @@ from zero to App Store / Google Play and into real stores and schools.
 
 #### Contact
 
-📫 hanxmone@gmail.com: available for remote full-time roles and freelance projects.
+📫 hanxmone@gmail.com: available for remote full-time roles, on-site work in Xiamen, and freelance projects.
 
-<sub>中文：12 年全栈工程师，专注 AI 应用、Flutter / Android 与硬件集成，可远程合作。</sub>
+<sub>中文：12 年全栈工程师，专注 AI 应用、Flutter / Android 与硬件集成，可远程或厦门驻场合作。</sub>
